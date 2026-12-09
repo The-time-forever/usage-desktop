@@ -5,7 +5,7 @@
   "main": "dist/main/main.js",
   "author": "ccusage",
   "license": "MIT",
-  "homepage": "https://github.com/ccusage/ccusage#readme",
+  "homepage": "https://github.com/The-time-forever/usage-desktop#readme",
   "private": true,
   "engines": {
     "node": ">=24.18.1"
@@ -171,7 +171,7 @@
     "publish": {
       "provider": "github",
       "owner": "The-time-forever",
-      "repo": "ccusage"
+      "repo": "usage-desktop"
     }
   }
 }
